@@ -1,0 +1,61 @@
+=== CONTROLLED YCSB BENCHMARK ===
+2026-07-20T18:08:35+00:00
+recordcount=50000 operationcount=50000 threads=4 repetitions=3
+Stopping nodemanagers
+Stopping resourcemanager
+Stopping namenodes on [localhost]
+Stopping datanodes
+Stopping secondary namenodes [ubuntu-server]
+--- loading one identical 50,000-record baseline per database ---
+mysql: [Warning] Using a password on the command line interface can be insecure.
+=== BASELINE RECORD COUNTS ===
+50000
+mysql: [Warning] Using a password on the command line interface can be insecure.
+50000
+--- workload=a repetition=1 database=MongoDB ---
+--- workload=a repetition=1 database=MySQL ---
+--- workload=a repetition=2 database=MongoDB ---
+--- workload=a repetition=2 database=MySQL ---
+--- workload=a repetition=3 database=MongoDB ---
+--- workload=a repetition=3 database=MySQL ---
+--- workload=b repetition=1 database=MongoDB ---
+--- workload=b repetition=1 database=MySQL ---
+--- workload=b repetition=2 database=MongoDB ---
+--- workload=b repetition=2 database=MySQL ---
+--- workload=b repetition=3 database=MongoDB ---
+--- workload=b repetition=3 database=MySQL ---
+--- workload=c repetition=1 database=MongoDB ---
+--- workload=c repetition=1 database=MySQL ---
+--- workload=c repetition=2 database=MongoDB ---
+--- workload=c repetition=2 database=MySQL ---
+--- workload=c repetition=3 database=MongoDB ---
+--- workload=c repetition=3 database=MySQL ---
+=== BENCHMARK SUMMARY ===
+database,workload,repetition,throughput_ops_sec,read_avg_us,read_p95_us,read_p99_us,update_avg_us,update_p95_us,update_p99_us
+mongodb,a,1,1674.1445121542893,2186.501139954402,6807,14247,2229.564182567303,6871,14383
+mongodb,a,2,1717.150903221375,2129.7653237121667,6531,13575,2206.3310317301934,6631,13503
+mongodb,a,3,1637.4652038644178,2337.752325954443,6755,14191,2344.766796999681,6815,14055
+mongodb,b,1,1665.9447572718489,2223.384914545187,6567,13831,2699.297408473879,7895,19487
+mongodb,b,2,1853.4307002261185,1962.8687113206752,5679,11631,2481.629911788292,6951,14111
+mongodb,b,3,1763.046544428773,2097.188464132176,6287,13071,2684.6958398744114,7767,14223
+mongodb,c,1,1920.4916458613404,1880.41176,5675,11919,,,
+mongodb,c,2,2133.196808737574,1719.29118,4767,8239,,,
+mongodb,c,3,2373.380168035316,1512.83144,4155,8567,,,
+mysql,a,1,245.1376938426314,1699.799847334378,6319,11799,30296.181568361942,55295,73663
+mysql,a,2,263.9957338289413,1638.7194736631604,6103,12095,28498.28107372885,52735,69951
+mysql,a,3,256.8079795375402,1782.8761497240662,6631,13159,29097.898655677363,53279,73215
+mysql,b,1,1452.6860164444056,1328.5580704931149,5679,12655,27548.22944932163,52095,68607
+mysql,b,2,1470.112610625974,1253.2228283764427,5267,11863,27293.789223454834,50975,71359
+mysql,b,3,1529.2390506483973,1201.0952811540565,5119,11031,26808.778413736713,50527,68287
+mysql,c,1,8594.018563080097,384.27936,1063,3609,,,
+mysql,c,2,5977.286312014346,567.75576,1735,4033,,,
+mysql,c,3,6105.006105006105,563.67806,1530,3895,,,
+=== RECORD COUNT VERIFICATION ===
+50000
+mysql: [Warning] Using a password on the command line interface can be insecure.
+50000
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       2.8Gi       631Mi       1.2Mi       2.7Gi       3.0Gi
+Swap:          2.0Gi       268Ki       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        25G   14G  9.6G  59% /

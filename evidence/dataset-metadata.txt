@@ -1,0 +1,6 @@
+source_file=yellow_tripdata_2025-01.parquet
+source_rows=3475226
+source_row_groups=4
+output_rows=3475226
+output_columns=14
+columns=vendor_id,pickup_datetime,dropoff_datetime,passenger_count,trip_distance,pu_location_id,do_location_id,payment_type,fare_amount,tip_amount,total_amount,congestion_surcharge,airport_fee,cbd_congestion_fee

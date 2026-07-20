@@ -1,0 +1,815 @@
+=== MONGODB DATA INGESTION ===
+2026-07-20T17:47:54+00:00
+{ ok: 1, dropped: 'nyc_taxi' }
+2026-07-20T17:47:56.539+0000	connected to: mongodb://127.0.0.1:27017/nyc_taxi
+2026-07-20T17:47:59.545+0000	nyc_taxi.trips	13.1MB
+2026-07-20T17:48:02.550+0000	nyc_taxi.trips	25.5MB
+2026-07-20T17:48:05.541+0000	nyc_taxi.trips	38.2MB
+2026-07-20T17:48:08.560+0000	nyc_taxi.trips	50.8MB
+2026-07-20T17:48:11.560+0000	nyc_taxi.trips	61.7MB
+2026-07-20T17:48:14.543+0000	nyc_taxi.trips	72.4MB
+2026-07-20T17:48:17.548+0000	nyc_taxi.trips	85.1MB
+2026-07-20T17:48:20.542+0000	nyc_taxi.trips	97.4MB
+2026-07-20T17:48:23.542+0000	nyc_taxi.trips	108MB
+2026-07-20T17:48:26.539+0000	nyc_taxi.trips	117MB
+2026-07-20T17:48:30.111+0000	nyc_taxi.trips	127MB
+2026-07-20T17:48:33.108+0000	nyc_taxi.trips	130MB
+2026-07-20T17:48:35.539+0000	nyc_taxi.trips	139MB
+2026-07-20T17:48:38.548+0000	nyc_taxi.trips	145MB
+2026-07-20T17:48:41.539+0000	nyc_taxi.trips	158MB
+2026-07-20T17:48:44.539+0000	nyc_taxi.trips	167MB
+2026-07-20T17:48:47.543+0000	nyc_taxi.trips	177MB
+2026-07-20T17:48:50.543+0000	nyc_taxi.trips	190MB
+2026-07-20T17:48:53.545+0000	nyc_taxi.trips	199MB
+2026-07-20T17:48:56.540+0000	nyc_taxi.trips	212MB
+2026-07-20T17:48:59.540+0000	nyc_taxi.trips	222MB
+2026-07-20T17:49:02.539+0000	nyc_taxi.trips	230MB
+2026-07-20T17:49:05.543+0000	nyc_taxi.trips	238MB
+2026-07-20T17:49:08.539+0000	nyc_taxi.trips	252MB
+2026-07-20T17:49:11.541+0000	nyc_taxi.trips	262MB
+2026-07-20T17:49:15.120+0000	nyc_taxi.trips	275MB
+2026-07-20T17:49:17.542+0000	nyc_taxi.trips	287MB
+2026-07-20T17:49:20.539+0000	nyc_taxi.trips	293MB
+2026-07-20T17:49:23.556+0000	nyc_taxi.trips	303MB
+2026-07-20T17:49:26.539+0000	nyc_taxi.trips	314MB
+2026-07-20T17:49:29.542+0000	nyc_taxi.trips	327MB
+2026-07-20T17:49:32.540+0000	nyc_taxi.trips	338MB
+2026-07-20T17:49:35.542+0000	nyc_taxi.trips	348MB
+2026-07-20T17:49:38.542+0000	nyc_taxi.trips	362MB
+2026-07-20T17:49:41.546+0000	nyc_taxi.trips	373MB
+2026-07-20T17:49:44.539+0000	nyc_taxi.trips	383MB
+2026-07-20T17:49:48.114+0000	nyc_taxi.trips	396MB
+2026-07-20T17:49:50.545+0000	nyc_taxi.trips	403MB
+2026-07-20T17:49:53.542+0000	nyc_taxi.trips	418MB
+2026-07-20T17:49:57.120+0000	nyc_taxi.trips	430MB
+2026-07-20T17:49:59.540+0000	nyc_taxi.trips	442MB
+2026-07-20T17:50:02.545+0000	nyc_taxi.trips	451MB
+2026-07-20T17:50:05.543+0000	nyc_taxi.trips	461MB
+2026-07-20T17:50:08.539+0000	nyc_taxi.trips	467MB
+2026-07-20T17:50:11.539+0000	nyc_taxi.trips	475MB
+2026-07-20T17:50:14.539+0000	nyc_taxi.trips	488MB
+2026-07-20T17:50:17.539+0000	nyc_taxi.trips	491MB
+2026-07-20T17:50:20.539+0000	nyc_taxi.trips	498MB
+2026-07-20T17:50:23.542+0000	nyc_taxi.trips	510MB
+2026-07-20T17:50:26.539+0000	nyc_taxi.trips	522MB
+2026-07-20T17:50:29.539+0000	nyc_taxi.trips	536MB
+2026-07-20T17:50:32.543+0000	nyc_taxi.trips	548MB
+2026-07-20T17:50:35.542+0000	nyc_taxi.trips	562MB
+2026-07-20T17:50:38.543+0000	nyc_taxi.trips	577MB
+2026-07-20T17:50:41.547+0000	nyc_taxi.trips	588MB
+2026-07-20T17:50:44.542+0000	nyc_taxi.trips	601MB
+2026-07-20T17:50:47.540+0000	nyc_taxi.trips	614MB
+2026-07-20T17:50:50.541+0000	nyc_taxi.trips	629MB
+2026-07-20T17:50:53.539+0000	nyc_taxi.trips	639MB
+2026-07-20T17:50:56.542+0000	nyc_taxi.trips	647MB
+2026-07-20T17:51:00.115+0000	nyc_taxi.trips	655MB
+2026-07-20T17:51:03.101+0000	nyc_taxi.trips	664MB
+2026-07-20T17:51:05.539+0000	nyc_taxi.trips	669MB
+2026-07-20T17:51:08.542+0000	nyc_taxi.trips	680MB
+2026-07-20T17:51:11.539+0000	nyc_taxi.trips	684MB
+2026-07-20T17:51:14.542+0000	nyc_taxi.trips	691MB
+2026-07-20T17:51:17.540+0000	nyc_taxi.trips	700MB
+2026-07-20T17:51:20.539+0000	nyc_taxi.trips	710MB
+2026-07-20T17:51:23.540+0000	nyc_taxi.trips	724MB
+2026-07-20T17:51:26.548+0000	nyc_taxi.trips	737MB
+2026-07-20T17:51:29.539+0000	nyc_taxi.trips	747MB
+2026-07-20T17:51:32.540+0000	nyc_taxi.trips	756MB
+2026-07-20T17:51:35.539+0000	nyc_taxi.trips	759MB
+2026-07-20T17:51:38.542+0000	nyc_taxi.trips	768MB
+2026-07-20T17:51:41.549+0000	nyc_taxi.trips	782MB
+2026-07-20T17:51:44.539+0000	nyc_taxi.trips	792MB
+2026-07-20T17:51:47.539+0000	nyc_taxi.trips	802MB
+2026-07-20T17:51:50.545+0000	nyc_taxi.trips	815MB
+2026-07-20T17:51:53.553+0000	nyc_taxi.trips	824MB
+2026-07-20T17:51:56.544+0000	nyc_taxi.trips	834MB
+2026-07-20T17:51:59.540+0000	nyc_taxi.trips	844MB
+2026-07-20T17:52:02.543+0000	nyc_taxi.trips	854MB
+2026-07-20T17:52:05.544+0000	nyc_taxi.trips	863MB
+2026-07-20T17:52:08.546+0000	nyc_taxi.trips	874MB
+2026-07-20T17:52:11.542+0000	nyc_taxi.trips	888MB
+2026-07-20T17:52:14.539+0000	nyc_taxi.trips	895MB
+2026-07-20T17:52:18.107+0000	nyc_taxi.trips	908MB
+2026-07-20T17:52:21.101+0000	nyc_taxi.trips	913MB
+2026-07-20T17:52:23.540+0000	nyc_taxi.trips	920MB
+2026-07-20T17:52:26.548+0000	nyc_taxi.trips	935MB
+2026-07-20T17:52:29.542+0000	nyc_taxi.trips	949MB
+2026-07-20T17:52:32.542+0000	nyc_taxi.trips	962MB
+2026-07-20T17:52:35.542+0000	nyc_taxi.trips	976MB
+2026-07-20T17:52:38.539+0000	nyc_taxi.trips	987MB
+2026-07-20T17:52:41.540+0000	nyc_taxi.trips	996MB
+2026-07-20T17:52:44.542+0000	nyc_taxi.trips	1007MB
+2026-07-20T17:52:47.542+0000	nyc_taxi.trips	1015MB
+2026-07-20T17:52:50.539+0000	nyc_taxi.trips	1.00GB
+2026-07-20T17:52:54.127+0000	nyc_taxi.trips	1.02GB
+2026-07-20T17:52:56.539+0000	nyc_taxi.trips	1.02GB
+2026-07-20T17:52:59.539+0000	nyc_taxi.trips	1.04GB
+2026-07-20T17:53:02.541+0000	nyc_taxi.trips	1.04GB
+2026-07-20T17:53:04.309+0000	nyc_taxi.trips	1.05GB
+2026-07-20T17:53:04.309+0000	3475226 document(s) imported successfully. 0 document(s) failed to import.
+2026-07-20T17:53:04.356+0000	connected to: mongodb://127.0.0.1:27017/nyc_taxi
+2026-07-20T17:53:04.410+0000	265 document(s) imported successfully. 0 document(s) failed to import.
+=== CREATE INDEXES ===
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  },
+  {
+    v: 2,
+    key: {
+      pu_location_id: 1
+    },
+    name: 'pu_location_id_1'
+  },
+  {
+    v: 2,
+    key: {
+      payment_type: 1,
+      total_amount: -1
+    },
+    name: 'payment_type_1_total_amount_-1'
+  },
+  {
+    v: 2,
+    key: {
+      pickup_datetime: 1
+    },
+    name: 'pickup_datetime_1'
+  },
+  {
+    v: 2,
+    key: {
+      pu_location_id: 1,
+      trip_distance: -1
+    },
+    name: 'pu_location_id_1_trip_distance_-1'
+  }
+]
+=== COLLECTION VERIFICATION ===
+trip_documents=3475226
+zone_documents=265
+{
+  ok: 1,
+  capped: false,
+  wiredTiger: {
+    metadata: {
+      formatVersion: 1
+    },
+    creationString: 'access_pattern_hint=none,allocation_size=4KB,app_metadata=(formatVersion=1),assert=(commit_timestamp=none,durable_timestamp=none,read_timestamp=none,write_timestamp=off),block_allocation=best,block_compressor=snappy,cache_resident=false,checksum=on,colgroups=,collator=,columns=,dictionary=0,encryption=(keyid=,name=),exclusive=false,extractor=,format=btree,huffman_key=,huffman_value=,ignore_in_memory_cache_size=false,immutable=false,import=(enabled=false,file_metadata=,repair=false),internal_item_max=0,internal_key_max=0,internal_key_truncate=true,internal_page_max=4KB,key_format=q,key_gap=10,leaf_item_max=0,leaf_key_max=0,leaf_page_max=32KB,leaf_value_max=64MB,log=(enabled=true),lsm=(auto_throttle=true,bloom=true,bloom_bit_count=16,bloom_config=,bloom_hash_count=8,bloom_oldest=false,chunk_count_limit=0,chunk_max=5GB,chunk_size=10MB,merge_custom=(prefix=,start_generation=0,suffix=),merge_max=15,merge_min=0),memory_page_image_max=0,memory_page_max=10m,os_cache_dirty_max=0,os_cache_max=0,prefix_compression=false,prefix_compression_min=4,readonly=false,source=,split_deepen_min_child=0,split_deepen_per_child=0,split_pct=90,tiered_object=false,tiered_storage=(auth_token=,bucket=,bucket_prefix=,cache_directory=,local_retention=300,name=,object_target_size=0),type=file,value_format=u,verbose=[],write_timestamp_usage=none',
+    type: 'file',
+    uri: 'statistics:table:collection-7-7493863600247777241',
+    LSM: {
+      'bloom filter false positives': 0,
+      'bloom filter hits': 0,
+      'bloom filter misses': 0,
+      'bloom filter pages evicted from cache': 0,
+      'bloom filter pages read into cache': 0,
+      'bloom filters in the LSM tree': 0,
+      'chunks in the LSM tree': 0,
+      'highest merge generation in the LSM tree': 0,
+      'queries that could have benefited from a Bloom filter that did not exist': 0,
+      'sleep for LSM checkpoint throttle': 0,
+      'sleep for LSM merge throttle': 0,
+      'total size of bloom filters': 0
+    },
+    'block-manager': {
+      'allocations requiring file extension': 10716,
+      'blocks allocated': 10864,
+      'blocks freed': 235,
+      'checkpoint size': 247205888,
+      'file allocation unit size': 4096,
+      'file bytes available for reuse': 24576,
+      'file magic number': 120897,
+      'file major version number': 1,
+      'file size in bytes': 253542400,
+      'minor version number': 0
+    },
+    btree: {
+      'btree checkpoint generation': 7,
+      'btree clean tree checkpoint expiration time': 0,
+      'btree compact pages reviewed': 0,
+      'btree compact pages selected to be rewritten': 0,
+      'btree compact pages skipped': 0,
+      'btree skipped by compaction as process would not reduce size': 0,
+      'column-store fixed-size leaf pages': 0,
+      'column-store internal pages': 0,
+      'column-store variable-size RLE encoded values': 0,
+      'column-store variable-size deleted values': 0,
+      'column-store variable-size leaf pages': 0,
+      'fixed-record size': 0,
+      'maximum internal page key size': 368,
+      'maximum internal page size': 4096,
+      'maximum leaf page key size': 2867,
+      'maximum leaf page size': 32768,
+      'maximum leaf page value size': 67108864,
+      'maximum tree depth': 4,
+      'number of key/value pairs': 0,
+      'overflow pages': 0,
+      'pages rewritten by compaction': 0,
+      'row-store empty values': 0,
+      'row-store internal pages': 0,
+      'row-store leaf pages': 0
+    },
+    cache: {
+      'bytes currently in the cache': 1423088437,
+      'bytes dirty in the cache cumulative': 6108775,
+      'bytes read into cache': 689673104,
+      'bytes written from cache': 1262055979,
+      'checkpoint blocked page eviction': 0,
+      'checkpoint of history store file blocked non-history store page eviction': 0,
+      'data source pages selected for eviction unable to be evicted': 26,
+      'eviction gave up due to detecting an out of order on disk value behind the last update on the chain': 0,
+      'eviction gave up due to detecting an out of order tombstone ahead of the selected on disk update': 0,
+      'eviction gave up due to detecting an out of order tombstone ahead of the selected on disk update after validating the update chain': 0,
+      'eviction gave up due to detecting out of order timestamps on the update chain after the selected on disk update': 0,
+      'eviction walk passes of a file': 65,
+      'eviction walk target pages histogram - 0-9': 2,
+      'eviction walk target pages histogram - 10-31': 19,
+      'eviction walk target pages histogram - 128 and higher': 0,
+      'eviction walk target pages histogram - 32-63': 0,
+      'eviction walk target pages histogram - 64-128': 44,
+      'eviction walk target pages reduced due to history store cache pressure': 0,
+      'eviction walks abandoned': 0,
+      'eviction walks gave up because they restarted their walk twice': 65,
+      'eviction walks gave up because they saw too many pages and found no candidates': 0,
+      'eviction walks gave up because they saw too many pages and found too few candidates': 0,
+      'eviction walks reached end of tree': 130,
+      'eviction walks restarted': 0,
+      'eviction walks started from root of tree': 65,
+      'eviction walks started from saved location in tree': 0,
+      'hazard pointer blocked page eviction': 26,
+      'history store table insert calls': 0,
+      'history store table insert calls that returned restart': 0,
+      'history store table out-of-order resolved updates that lose their durable timestamp': 0,
+      'history store table out-of-order updates that were fixed up by reinserting with the fixed timestamp': 0,
+      'history store table reads': 0,
+      'history store table reads missed': 0,
+      'history store table reads requiring squashed modifies': 0,
+      'history store table truncation by rollback to stable to remove an unstable update': 0,
+      'history store table truncation by rollback to stable to remove an update': 0,
+      'history store table truncation to remove an update': 0,
+      'history store table truncation to remove range of updates due to key being removed from the data page during reconciliation': 0,
+      'history store table truncation to remove range of updates due to out-of-order timestamp update on data page': 0,
+      'history store table writes requiring squashed modifies': 0,
+      'in-memory page passed criteria to be split': 361,
+      'in-memory page splits': 179,
+      'internal pages evicted': 0,
+      'internal pages split during eviction': 1,
+      'leaf pages split during eviction': 184,
+      'modified pages evicted': 363,
+      'overflow pages read into cache': 0,
+      'page split during eviction deepened the tree': 1,
+      'page written requiring history store records': 0,
+      'pages read into cache': 5821,
+      'pages read into cache after truncate': 1,
+      'pages read into cache after truncate in prepare state': 0,
+      'pages requested from the cache': 3793733,
+      'pages seen by eviction walk': 203266,
+      'pages written from cache': 10854,
+      'pages written requiring in-memory restoration': 166,
+      'the number of times full update inserted to history store': 0,
+      'the number of times reverse modify inserted to history store': 0,
+      'tracked dirty bytes in the cache': 47365828,
+      'unmodified pages evicted': 4756
+    },
+    cache_walk: {
+      'Average difference between current eviction generation when the page was last considered': 0,
+      'Average on-disk page image size seen': 0,
+      'Average time in cache for pages that have been visited by the eviction server': 0,
+      'Average time in cache for pages that have not been visited by the eviction server': 0,
+      'Clean pages currently in cache': 0,
+      'Current eviction generation': 0,
+      'Dirty pages currently in cache': 0,
+      'Entries in the root page': 0,
+      'Internal pages currently in cache': 0,
+      'Leaf pages currently in cache': 0,
+      'Maximum difference between current eviction generation when the page was last considered': 0,
+      'Maximum page size seen': 0,
+      'Minimum on-disk page image size seen': 0,
+      'Number of pages never visited by eviction server': 0,
+      'On-disk page image sizes smaller than a single allocation unit': 0,
+      'Pages created in memory and never written': 0,
+      'Pages currently queued for eviction': 0,
+      'Pages that could not be queued for eviction': 0,
+      'Refs skipped during cache traversal': 0,
+      'Size of the root page': 0,
+      'Total number of pages currently in cache': 0
+    },
+    'checkpoint-cleanup': {
+      'pages added for eviction': 1,
+      'pages removed': 0,
+      'pages skipped during tree walk': 2301,
+      'pages visited': 29239
+    },
+    compression: {
+      'compressed page maximum internal page size prior to compression': 4096,
+      'compressed page maximum leaf page size prior to compression ': 131072,
+      'compressed pages read': 5821,
+      'compressed pages written': 10656,
+      'page written failed to compress': 0,
+      'page written was too small to compress': 198
+    },
+    cursor: {
+      'Total number of entries skipped by cursor next calls': 0,
+      'Total number of entries skipped by cursor prev calls': 0,
+      'Total number of entries skipped to position the history store cursor': 0,
+      'Total number of times a search near has exited due to prefix config': 0,
+      'bulk loaded cursor insert calls': 0,
+      'cache cursors reuse count': 6958,
+      'close calls that result in cache': 6962,
+      'create calls': 4,
+      'cursor next calls that skip due to a globally visible history store tombstone': 0,
+      'cursor next calls that skip greater than or equal to 100 entries': 0,
+      'cursor next calls that skip less than 100 entries': 17376140,
+      'cursor prev calls that skip due to a globally visible history store tombstone': 0,
+      'cursor prev calls that skip greater than or equal to 100 entries': 0,
+      'cursor prev calls that skip less than 100 entries': 1,
+      'insert calls': 3475226,
+      'insert key and value bytes': 1267997823,
+      modify: 0,
+      'modify key and value bytes affected': 0,
+      'modify value bytes modified': 0,
+      'next calls': 17376140,
+      'open cursor count': 0,
+      'operation restarted': 192,
+      'prev calls': 1,
+      'remove calls': 0,
+      'remove key bytes removed': 0,
+      'reserve calls': 0,
+      'reset calls': 31296,
+      'search calls': 0,
+      'search history store calls': 0,
+      'search near calls': 17375,
+      'truncate calls': 0,
+      'update calls': 0,
+      'update key and value bytes': 0,
+      'update value size change': 0
+    },
+    reconciliation: {
+      'approximate byte size of timestamps in pages written': 0,
+      'approximate byte size of transaction IDs in pages written': 10552,
+      'dictionary matches': 0,
+      'fast-path pages deleted': 0,
+      'internal page key bytes discarded using suffix compression': 21210,
+      'internal page multi-block writes': 4,
+      'internal-page overflow keys': 0,
+      'leaf page key bytes discarded using prefix compression': 0,
+      'leaf page multi-block writes': 189,
+      'leaf-page overflow keys': 0,
+      'maximum blocks required for a page': 1,
+      'overflow values written': 0,
+      'page reconciliation calls': 299,
+      'page reconciliation calls for eviction': 166,
+      'pages deleted': 1,
+      'pages written including an aggregated newest start durable timestamp ': 0,
+      'pages written including an aggregated newest stop durable timestamp ': 0,
+      'pages written including an aggregated newest stop timestamp ': 0,
+      'pages written including an aggregated newest stop transaction ID': 0,
+      'pages written including an aggregated newest transaction ID ': 1,
+      'pages written including an aggregated oldest start timestamp ': 0,
+      'pages written including an aggregated prepare': 0,
+      'pages written including at least one prepare': 0,
+      'pages written including at least one start durable timestamp': 0,
+      'pages written including at least one start timestamp': 0,
+      'pages written including at least one start transaction ID': 4,
+      'pages written including at least one stop durable timestamp': 0,
+      'pages written including at least one stop timestamp': 0,
+      'pages written including at least one stop transaction ID': 0,
+      'records written including a prepare': 0,
+      'records written including a start durable timestamp': 0,
+      'records written including a start timestamp': 0,
+      'records written including a start transaction ID': 1319,
+      'records written including a stop durable timestamp': 0,
+      'records written including a stop timestamp': 0,
+      'records written including a stop transaction ID': 0
+    },
+    session: {
+      'object compaction': 0,
+      'tiered operations dequeued and processed': 0,
+      'tiered operations scheduled': 0,
+      'tiered storage local retention time (secs)': 0
+    },
+    transaction: {
+      'checkpoint has acquired a snapshot for its transaction': 0,
+      'race to read prepared update retry': 0,
+      'rollback to stable history store records with stop timestamps older than newer records': 0,
+      'rollback to stable inconsistent checkpoint': 0,
+      'rollback to stable keys removed': 0,
+      'rollback to stable keys restored': 0,
+      'rollback to stable restored tombstones from history store': 0,
+      'rollback to stable restored updates from history store': 0,
+      'rollback to stable skipping delete rle': 0,
+      'rollback to stable skipping stable rle': 0,
+      'rollback to stable sweeping history store keys': 0,
+      'rollback to stable updates removed from history store': 0,
+      'transaction checkpoints due to obsolete pages': 0,
+      'update conflicts': 0
+    }
+  },
+  sharded: false,
+  size: 1196.07857131958,
+  count: 3475226,
+  storageSize: 241.796875,
+  totalIndexSize: 161.00390625,
+  totalSize: 402.80078125,
+  indexSizes: {
+    _id_: 35.8515625,
+    pu_location_id_1: 18.4609375,
+    'payment_type_1_total_amount_-1': 28.6015625,
+    pickup_datetime_1: 43.67578125,
+    'pu_location_id_1_trip_distance_-1': 34.4140625
+  },
+  avgObjSize: 360,
+  ns: 'nyc_taxi.trips',
+  nindexes: 5,
+  scaleFactor: 1048576
+}
+=== NOSQL QUERIES: MATCH/GROUP/SORT ===
+QUERY 1 - WHERE equivalent: expensive card-paid journeys
+[
+  {
+    pickup_datetime: '2025-01-15 19:14:42',
+    trip_distance: 143.54,
+    pu_location_id: 132,
+    total_amount: 969.05
+  },
+  {
+    pickup_datetime: '2025-01-13 17:19:58',
+    trip_distance: 133.3,
+    pu_location_id: 132,
+    total_amount: 896.5
+  },
+  {
+    pickup_datetime: '2025-01-26 19:25:41',
+    trip_distance: 0,
+    pu_location_id: 216,
+    total_amount: 801
+  },
+  {
+    pickup_datetime: '2025-01-22 15:09:41',
+    trip_distance: 83.02,
+    pu_location_id: 48,
+    total_amount: 734.74
+  },
+  {
+    pickup_datetime: '2025-01-17 13:04:58',
+    trip_distance: 91.7,
+    pu_location_id: 132,
+    total_amount: 691.79
+  },
+  {
+    pickup_datetime: '2025-01-28 13:58:52',
+    trip_distance: 91.27,
+    pu_location_id: 132,
+    total_amount: 658.08
+  },
+  {
+    pickup_datetime: '2025-01-24 21:35:26',
+    trip_distance: 0,
+    pu_location_id: 265,
+    total_amount: 613.2
+  },
+  {
+    pickup_datetime: '2025-01-21 15:13:14',
+    trip_distance: 94.67,
+    pu_location_id: 132,
+    total_amount: 602.95
+  },
+  {
+    pickup_datetime: '2025-01-31 13:31:21',
+    trip_distance: 53.03,
+    pu_location_id: 74,
+    total_amount: 598.92
+  },
+  {
+    pickup_datetime: '2025-01-19 20:02:13',
+    trip_distance: 72.25,
+    pu_location_id: 132,
+    total_amount: 555.92
+  }
+]
+QUERY 2 - GROUP BY and ORDER BY equivalent: busiest pickup zones
+[
+  {
+    _id: 161,
+    trip_count: 169977,
+    average_distance: 3.7902626825982337,
+    average_revenue: 22.90063549774381,
+    total_revenue: 3892581.32
+  },
+  {
+    _id: 237,
+    trip_count: 163703,
+    average_distance: 1.6748062650043065,
+    average_revenue: 19.260463949958154,
+    total_revenue: 3152995.73
+  },
+  {
+    _id: 236,
+    trip_count: 155647,
+    average_distance: 2.45722333228395,
+    average_revenue: 19.712523081074483,
+    total_revenue: 3068195.08
+  },
+  {
+    _id: 132,
+    trip_count: 146137,
+    average_distance: 15.112334590144865,
+    average_revenue: 72.35092426969213,
+    total_revenue: 10573147.02
+  },
+  {
+    _id: 230,
+    trip_count: 125829,
+    average_distance: 2.76959683379825,
+    average_revenue: 25.222313139260425,
+    total_revenue: 3173698.44
+  },
+  {
+    _id: 186,
+    trip_count: 119131,
+    average_distance: 3.687778076235405,
+    average_revenue: 22.834925754001898,
+    total_revenue: 2720347.54
+  },
+  {
+    _id: 162,
+    trip_count: 117930,
+    average_distance: 2.1622711778173493,
+    average_revenue: 22.673628762825405,
+    total_revenue: 2673901.04
+  },
+  {
+    _id: 142,
+    trip_count: 110585,
+    average_distance: 2.6803949902789705,
+    average_revenue: 20.922262422570874,
+    total_revenue: 2313688.39
+  },
+  {
+    _id: 239,
+    trip_count: 96614,
+    average_distance: 4.897456786801085,
+    average_revenue: 20.417573126047984,
+    total_revenue: 1972623.41
+  },
+  {
+    _id: 163,
+    trip_count: 95906,
+    average_distance: 2.2643323671094615,
+    average_revenue: 23.183809563530957,
+    total_revenue: 2223466.44
+  }
+]
+QUERY 3 - GROUP BY and ORDER BY equivalent: demand by pickup hour
+[
+  {
+    _id: '18',
+    trip_count: 267951,
+    average_fare: 15.355887568995824,
+    total_revenue: 6566541.38
+  },
+  {
+    _id: '17',
+    trip_count: 253518,
+    average_fare: 16.35459876616256,
+    total_revenue: 6565618.13
+  },
+  {
+    _id: '19',
+    trip_count: 221055,
+    average_fare: 15.864521499174412,
+    total_revenue: 5575551.51
+  },
+  {
+    _id: '16',
+    trip_count: 217051,
+    average_fare: 17.810022713555803,
+    total_revenue: 6029906.12
+  },
+  {
+    _id: '15',
+    trip_count: 213694,
+    average_fare: 17.822357623517743,
+    total_revenue: 5573589.56
+  },
+  {
+    _id: '21',
+    trip_count: 205978,
+    average_fare: 16.43850047092408,
+    total_revenue: 5193015.73
+  },
+  {
+    _id: '14',
+    trip_count: 202289,
+    average_fare: 17.7663627285715,
+    total_revenue: 5268653.56
+  },
+  {
+    _id: '20',
+    trip_count: 195001,
+    average_fare: 16.393393521058865,
+    total_revenue: 4921270.1
+  },
+  {
+    _id: '13',
+    trip_count: 186144,
+    average_fare: 17.21000590940347,
+    total_revenue: 4715047.41
+  },
+  {
+    _id: '22',
+    trip_count: 182214,
+    average_fare: 16.79308038899316,
+    total_revenue: 4622288.63
+  },
+  {
+    _id: '12',
+    trip_count: 175432,
+    average_fare: 21.694369727301748,
+    total_revenue: 5206860.59
+  },
+  {
+    _id: '11',
+    trip_count: 160076,
+    average_fare: 16.590303605787252,
+    total_revenue: 3927036.05
+  },
+  {
+    _id: '10',
+    trip_count: 148316,
+    average_fare: 16.725293225275763,
+    total_revenue: 3672648.45
+  },
+  {
+    _id: '09',
+    trip_count: 142877,
+    average_fare: 16.62802634433814,
+    total_revenue: 3496775.88
+  },
+  {
+    _id: '08',
+    trip_count: 141305,
+    average_fare: 16.71697710625951,
+    total_revenue: 3410758.2399999998
+  },
+  {
+    _id: '23',
+    trip_count: 136812,
+    average_fare: 17.39801698681402,
+    total_revenue: 3534362.05
+  },
+  {
+    _id: '07',
+    trip_count: 102581,
+    average_fare: 17.855764712763573,
+    total_revenue: 2599478.08
+  },
+  {
+    _id: '00',
+    trip_count: 93417,
+    average_fare: 17.175184388280506,
+    total_revenue: 2371982.77
+  },
+  {
+    _id: '01',
+    trip_count: 64484,
+    average_fare: 15.642910489423732,
+    total_revenue: 1504284.38
+  },
+  {
+    _id: '06',
+    trip_count: 50026,
+    average_fare: 19.565085155719025,
+    total_revenue: 1356957.11
+  },
+  {
+    _id: '02',
+    trip_count: 43929,
+    average_fare: 14.755290127250792,
+    total_revenue: 973494.86
+  },
+  {
+    _id: '03',
+    trip_count: 28492,
+    average_fare: 15.201794187842202,
+    total_revenue: 644218.37
+  },
+  {
+    _id: '05',
+    trip_count: 22551,
+    average_fare: 22.940501086426323,
+    total_revenue: 714342.51
+  },
+  {
+    _id: '04',
+    trip_count: 20033,
+    average_fare: 19.88607148205461,
+    total_revenue: 560345.33
+  }
+]
+QUERY 4 - GROUP BY and ORDER BY equivalent: payment behaviour
+[
+  {
+    _id: 1,
+    trip_count: 2444393,
+    average_tip: 4.106072926898416,
+    total_tips: 10036855.92
+  },
+  {
+    _id: 0,
+    trip_count: 540149,
+    average_tip: 0.45235298038133925,
+    total_tips: 244338.01
+  },
+  {
+    _id: 2,
+    trip_count: 390429,
+    average_tip: 0.002713630391185081,
+    total_tips: 1059.48
+  },
+  {
+    _id: 4,
+    trip_count: 76481,
+    average_tip: 0.04398464978229887,
+    total_tips: 3363.9900000000002
+  },
+  {
+    _id: 3,
+    trip_count: 23773,
+    average_tip: 0.016865772094392797,
+    total_tips: 400.95
+  },
+  {
+    _id: 5,
+    trip_count: 1,
+    average_tip: 0,
+    total_tips: 0
+  }
+]
+QUERY 5 - Indexed WHERE and ORDER BY equivalent
+[
+  {
+    pickup_datetime: '2025-01-09 12:19:06',
+    trip_distance: 4020.04,
+    do_location_id: 25,
+    total_amount: 101.05
+  },
+  {
+    pickup_datetime: '2025-01-11 15:01:08',
+    trip_distance: 165.91,
+    do_location_id: 219,
+    total_amount: 24.79
+  },
+  {
+    pickup_datetime: '2025-01-15 19:14:42',
+    trip_distance: 143.54,
+    do_location_id: 265,
+    total_amount: 969.05
+  },
+  {
+    pickup_datetime: '2025-01-25 13:02:38',
+    trip_distance: 139.7,
+    do_location_id: 265,
+    total_amount: 452.75
+  },
+  {
+    pickup_datetime: '2025-01-13 17:19:58',
+    trip_distance: 133.3,
+    do_location_id: 265,
+    total_amount: 896.5
+  },
+  {
+    pickup_datetime: '2025-01-01 23:13:43',
+    trip_distance: 132.27,
+    do_location_id: 265,
+    total_amount: -865.39
+  },
+  {
+    pickup_datetime: '2025-01-01 23:13:43',
+    trip_distance: 132.27,
+    do_location_id: 265,
+    total_amount: 865.39
+  },
+  {
+    pickup_datetime: '2025-01-12 11:52:37',
+    trip_distance: 131.88,
+    do_location_id: 265,
+    total_amount: -537.75
+  },
+  {
+    pickup_datetime: '2025-01-12 11:52:37',
+    trip_distance: 131.88,
+    do_location_id: 265,
+    total_amount: 552.75
+  },
+  {
+    pickup_datetime: '2025-01-29 17:23:43',
+    trip_distance: 120.1,
+    do_location_id: 265,
+    total_amount: 409.69
+  }
+]

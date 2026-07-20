@@ -1,0 +1,28 @@
+=== DATA STORAGE SOLUTIONS - ENVIRONMENT BOOTSTRAP ===
+2026-07-20T17:24:55+00:00
+ Static hostname: ubuntu-server
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: 32fc15d59ead4c2a9a22d814cfb2a1c2
+         Boot ID: a8dde4a26cb045e48cef9632e8736e17
+  Virtualization: oracle
+Operating System: Ubuntu 24.04.4 LTS
+          Kernel: Linux 6.8.0-117-generic
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+Firmware Version: VirtualBox
+   Firmware Date: Fri 2006-12-01
+    Firmware Age: 19y 7month 2w 4d
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       439Mi       5.0Gi       1.1Mi       642Mi       5.4Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        25G  4.9G   19G  21% /
+Hit:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:2 http://ie.archive.ubuntu.com/ubuntu noble InRelease
+Hit:3 http://ie.archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://ie.archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
+E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 1422 (apt-get)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?

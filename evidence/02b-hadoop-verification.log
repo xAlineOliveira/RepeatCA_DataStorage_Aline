@@ -1,0 +1,80 @@
+LOCALHOST_SSH_OK
+HOSTNAME_SSH_OK
+Stopping nodemanagers
+Stopping resourcemanager
+Stopping namenodes on [localhost]
+Stopping datanodes
+Stopping secondary namenodes [ubuntu-server]
+Starting namenodes on [localhost]
+Starting datanodes
+Starting secondary namenodes [ubuntu-server]
+Starting resourcemanager
+Starting nodemanagers
+=== HADOOP VERIFICATION ===
+Hadoop 3.5.0
+Source code repository https://github.com/apache/hadoop.git -r dbcc7cd797100e6b32cd84f85b53a5193a5f9af0
+Compiled by cnauroth on 2026-03-24T16:56Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.25.5
+From source with checksum 64582ed0a62a169c39a19c734a8f33b5
+This command was run using /opt/hadoop-3.5.0/share/hadoop/common/hadoop-common-3.5.0.jar
+12385 ResourceManager
+11826 DataNode
+12102 SecondaryNameNode
+12999 Jps
+12519 NodeManager
+11690 NameNode
+Configured Capacity: 26238750720 (24.44 GB)
+Present Capacity: 16634834944 (15.49 GB)
+DFS Remaining: 16634810368 (15.49 GB)
+DFS Used: 24576 (24 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: ubuntu-server
+Decommission Status : Normal
+Configured Capacity: 26238750720 (24.44 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 8245121024 (7.68 GB)
+DFS Remaining: 16634810368 (15.49 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 63.40%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Jul 20 17:30:30 UTC 2026
+Last Block Report: Mon Jul 20 17:30:03 UTC 2026
+Num of Blocks: 0
+
+
+2026-07-20 17:30:35,290 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+ubuntu-server:42345	        RUNNING	ubuntu-server:8042	                           0
+drwxr-xr-x   - admin supergroup          0 2026-07-20 17:30 /user/admin/input
+drwxr-xr-x   - admin supergroup          0 2026-07-20 17:30 /user/admin/output
+{
+  "State": "active",
+  "HostAndPort": "localhost:9000"
+}
